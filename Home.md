@@ -1,5 +1,6 @@
 Welcome to the pig-latin-rest wiki!
 
+<div>
 <rapi-doc
   spec-url = "https://petstore.swagger.io/v2/swagger.json"
   theme = 'dark'
@@ -12,3 +13,4 @@ Welcome to the pig-latin-rest wiki!
   render-style = "read"
 >
 </rapi-doc>
+</div>

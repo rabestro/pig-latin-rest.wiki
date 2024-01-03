@@ -1,0 +1,14 @@
+Welcome to the pig-latin-rest wiki!
+
+<rapi-doc
+  spec-url = "https://petstore.swagger.io/v2/swagger.json"
+  theme = 'dark'
+  show-header = 'false'
+  show-info = 'false'
+  allow-authentication ='false'
+  allow-server-selection = 'false'
+  allow-api-list-style-selection ='false'
+  theme = 'dark'
+  render-style = "read"
+>
+</rapi-doc>
